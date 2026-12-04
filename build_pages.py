@@ -11,6 +11,23 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PUB = os.path.join(HERE, 'public')
 os.makedirs(PUB, exist_ok=True)
 
+import shutil
+os.makedirs(os.path.join(PUB, 'assets', 'shop'), exist_ok=True)
+for _i in (1, 2, 3, 4):  # photos-first gallery source: photos/photo-N.jpg (receipt-verified picks)
+    shutil.copyfile(os.path.join(HERE, 'photos', 'photo-%d.jpg' % _i),
+                    os.path.join(PUB, 'assets', 'shop', 'cafe-smultronstalle-%d.jpg' % _i))
+
+GALLERY = '''  <section class="gph-sec" id="photos" aria-label="Photos">
+    <h2 style="text-align:center;margin:0 0 18px;font-size:1.3rem">Photos</h2>
+    <div class="gph-grid">
+      <figure><img src="/assets/shop/cafe-smultronstalle-1.jpg" alt="Cafe Smultronstalle — photo 1" width="900" height="675" style="height:auto"></figure>
+      <figure><img src="/assets/shop/cafe-smultronstalle-2.jpg" alt="Cafe Smultronstalle — photo 2" width="900" height="675" style="height:auto"></figure>
+      <figure><img src="/assets/shop/cafe-smultronstalle-3.jpg" alt="Cafe Smultronstalle — photo 3" width="900" height="675" style="height:auto"></figure>
+      <figure><img src="/assets/shop/cafe-smultronstalle-4.jpg" alt="Cafe Smultronstalle — photo 4" width="900" height="675" style="height:auto"></figure>
+    </div>
+  </section>
+'''
+
 ORIGIN = 'https://cafe-smultronstalle-demo.up.railway.app'
 BRAND = 'Cafe Smultronstalle'
 STREET = '6 Wapping Road'
@@ -133,7 +150,7 @@ PAGES['index.html'] = head(
     <p class="sub">A Swedish-inspired baking cafe in the village of Broad Brook — cardamom buns, house-made pastries, and coffee &amp; tea, made to be shared.</p>
     <p class="cta-row"><a class="btn" href="/visit">Visit us</a> <a class="btn btn-ghost" href="/bakes">What we bake</a></p>
   </section>
-
+{GALLERY}
   <section class="band" aria-label="The bakes">
     <h2>From the ovens</h2>
     <div class="grid3">
@@ -396,6 +413,11 @@ a:hover {{ color: var(--ink); }}
 .btn-ghost:hover {{ background: var(--ink); color: var(--cream) !important; }}
 .btn-sm {{ padding: 7px 14px; font-size: .85rem; }}
 .ctarow {{ display: flex; gap: 12px; flex-wrap: wrap; }}
+.gph-sec {{ padding: 36px 18px; }}
+.gph-grid {{ display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; max-width: 1060px; margin: 0 auto; }}
+.gph-grid figure {{ margin: 0; }}
+.gph-grid img {{ width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; border-radius: 10px; display: block; }}
+@media (max-width: 700px) {{ .gph-grid {{ grid-template-columns: repeat(2, minmax(0,1fr)); }} }}
 main {{ display: block; flex: 1 0 auto; }}
 h1 {{ font-size: clamp(1.9rem, 4.5vw, 2.8rem); margin: 34px auto 10px; padding: 0 22px; max-width: 1060px; }}
 .hero h1 {{ margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; }}
@@ -409,9 +431,11 @@ h2 {{ font-size: clamp(1.3rem, 3vw, 1.7rem); margin: 0 0 14px; }}
 .band {{ padding: 40px 22px; max-width: 1060px; margin: 0 auto; }}
 .band.alt {{ background: var(--cream2); border-radius: 18px; }}
 .grid3 {{ display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }}
-.card {{ background: var(--paper); border: 1px solid #e4dcc8; border-radius: 14px; padding: 18px 20px; }}
+.card {{ background: var(--paper); border: 1px solid #e4dcc8; border-radius: 14px; padding: 18px 20px;
+  display: flex; flex-direction: column; }}
 .card h3 {{ margin: 0 0 8px; font-size: 1.12rem; }}
 .card p {{ margin: 6px 0; }}
+.card p:last-of-type {{ margin-top: auto; }}
 .prose {{ max-width: 1060px; margin: 0 auto; padding: 8px 22px 30px; }}
 .prose p {{ max-width: 62em; }}
 .src {{ color: #6d7a70; font-size: .85rem; }}
