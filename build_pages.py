@@ -221,7 +221,8 @@ def detail(slug, title, desc, h1, body, extra_ld=None):
 {body}
   </section>
   <section class="band alt" aria-label="More">
-    <p><a class="btn btn-ghost" href="/bakes">All bakes</a> <a class="btn" href="/visit">Visit the cafe</a></p>
+    <p>Three things the cafe publishes: cardamom buns, house-made pastries, and coffee and tea.</p>
+    <p class="ctarow"><a class="btn btn-ghost" href="/bakes">All bakes</a> <a class="btn" href="/visit">Visit the cafe</a></p>
   </section>
 </main>
 {FOOT}'''
@@ -232,7 +233,7 @@ PAGES['cardamom-buns.html'] = detail('/cardamom-buns',
     'Cardamom buns',
     '''    <p>Cardamom is the spice that smells like every good Scandinavian kitchen: warm, resinous, a little citrusy. In Sweden it goes into buns, coffeecake, and the long table of a holiday bake sale — and at Cafe Smultronstalle it names the shelf we are proudest of.</p>
     <p>The opening coverage leads with them: CT Insider's headline is &ldquo;New Swedish cafe opens in East Windsor with cardamom buns and house-made pastries,&rdquo; and Patch calls the cafe a new tenant &ldquo;serving Swedish cardamom buns and coffee.&rdquo;</p>
-    <p class="src">Listed among the cafe's own offerings: cardamom buns, house-made pastries, coffee and tea (cafe page JSON; Patch 12-04; CT Insider 12-04).</p>''',
+    <p class="src">Listed among the cafe's own published offerings: cardamom buns, house-made pastries, coffee and tea (per the cafe's listings; Patch and CT Insider, Dec 2026).</p>''',
     ld({"@context": "https://schema.org", "@type": "Service", "serviceType": "Cardamom buns",
         "provider": {"@type": "CafeOrCoffeeShop", "name": BRAND},
         "areaServed": {"@type": "Place", "name": "Broad Brook, East Windsor, CT"}}))
@@ -241,17 +242,17 @@ PAGES['pastries.html'] = detail('/pastries',
     'House-Made Pastries — Cafe Smultronstalle, Broad Brook CT',
     'House-made pastries at Cafe Smultronstalle: Swedish-inspired baking made in the cafe kitchen at 6 Wapping Road, Broad Brook (East Windsor), CT.',
     'House-made pastries',
-    '''    <p>&ldquo;House-made&rdquo; is doing a lot of work in one word: these pastries are made in the cafe, not delivered in a box to be re-marked. The cafe describes its mission as bringing people together over &ldquo;thoughtfully made Swedish-inspired baking&rdquo; — the pastries are where that sentence becomes lunch.</p>
+    '''    <p>&ldquo;House-made&rdquo; is doing a lot of work in one word: these pastries are made in the cafe, not delivered in a box and relabeled. The cafe describes its mission as bringing people together over &ldquo;thoughtfully made Swedish-inspired baking&rdquo; — the pastries are where that sentence becomes lunch.</p>
     <p>What is in the case changes with the ovens; the cafe publishes what is ready on its Instagram, <a href="{IG}" rel="noopener">@smultronstallecafe</a>.</p>
-    <p class="src">Offerings as published: house-made pastries (cafe page JSON; Patch 12-04).</p>'''.replace('{IG}', IG))
+    <p class="src">Offerings as published by the cafe: house-made pastries (per the cafe's listings; Patch, Dec 2026).</p>'''.replace('{IG}', IG))
 
 PAGES['coffee-tea.html'] = detail('/coffee-tea',
     'Coffee & Tea — Cafe Smultronstalle, Broad Brook CT',
     'Coffee and tea at Cafe Smultronstalle, the Swedish-inspired baking cafe at 6 Wapping Road, Broad Brook (East Windsor), CT.',
     'Coffee & tea',
     '''    <p>A baking cafe without drinks is a bakery with ambition. Cafe Smultronstalle publishes coffee and tea alongside its buns and pastries — the plain engineering of a bake table: something warm to pour while the cardamom does its work.</p>
-    <p>No café lies here. No espresso-machine bragging. Coffee, tea, bun. That is the whole pitch and it is honest.</p>
-    <p class="src">Offerings as published: coffee and tea (cafe page JSON; Patch 12-04).</p>''')
+    <p>No fuss, no bragging. Coffee, tea, bun. That is the whole pitch, and it is honest.</p>
+    <p class="src">Offerings as published by the cafe: coffee and tea (per the cafe's listings; Patch, Dec 2026).</p>''')
 
 # ---------------------------------------------------------------- visit
 PAGES['visit.html'] = head(
@@ -371,7 +372,8 @@ CSS = f''':root {{
 * {{ box-sizing: border-box; }}
 html {{ scroll-behavior: smooth; }}
 body {{ margin: 0; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  color: var(--ink); background: var(--cream); line-height: 1.55; }}
+  color: var(--ink); background: var(--cream); line-height: 1.55;
+  display: flex; flex-direction: column; min-height: 100vh; }}
 h1, h2, h3, .fbrand {{ font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, "Times New Roman", serif; }}
 a {{ color: var(--berry); }}
 a:hover {{ color: var(--ink); }}
@@ -393,8 +395,10 @@ a:hover {{ color: var(--ink); }}
 .btn-ghost {{ background: transparent; color: var(--ink) !important; border: 1.5px solid var(--ink); }}
 .btn-ghost:hover {{ background: var(--ink); color: var(--cream) !important; }}
 .btn-sm {{ padding: 7px 14px; font-size: .85rem; }}
-main {{ display: block; }}
-h1 {{ font-size: clamp(1.9rem, 4.5vw, 2.8rem); margin: 34px 22px 10px; max-width: 1060px; }}
+.ctarow {{ display: flex; gap: 12px; flex-wrap: wrap; }}
+main {{ display: block; flex: 1 0 auto; }}
+h1 {{ font-size: clamp(1.9rem, 4.5vw, 2.8rem); margin: 34px auto 10px; padding: 0 22px; max-width: 1060px; }}
+.hero h1 {{ margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; }}
 h2 {{ font-size: clamp(1.3rem, 3vw, 1.7rem); margin: 0 0 14px; }}
 .hero {{ padding: 60px 22px 46px; max-width: 1060px; margin: 0 auto; }}
 .hero.slim {{ padding: 70px 22px; text-align: center; }}
@@ -438,7 +442,7 @@ h2 {{ font-size: clamp(1.3rem, 3vw, 1.7rem); margin: 0 0 14px; }}
   .navbtn i::after {{ top: 8px; }}
   .links {{ display: none; width: 100%; flex-direction: column; align-items: flex-start; gap: 12px; padding: 10px 0 4px; }}
   .navtoggle:checked ~ .links {{ display: flex; }}
-  h1 {{ margin: 26px 16px 8px; }}
+  h1 {{ margin: 26px auto 8px; padding-left: 16px; padding-right: 16px; }}
   .band, .prose, .hero {{ padding-left: 16px; padding-right: 16px; }}
 }}
 '''
