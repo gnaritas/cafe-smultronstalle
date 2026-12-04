@@ -1,0 +1,55 @@
+{
+ "slug": "cafe-smultronstalle",
+ "biz": "Cafe Smultronstalle",
+ "detail_name": "Cafe Smultronstalle",
+ "matched_name": "Cafe Smultronstalle",
+ "matched_addr": "6 Wapping Rd, Broad Brook, CT 06016",
+ "fid": "0x89e6f931828611bf:0x68f0269e00376251",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-04T14:26:56-0800",
+ "count": 5,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeMmdgdP4YeLnjfmf5VvKSfoEBqaf2BPiKuHcCdPn5TjmS8zgNZ7D0PYNBeaBC750HskyQaP28K54duk3PqzkHj-l9ZIVu4hvvtWnK2f5XxiE3DFKZSA7vQDCinqd43rVmHDJUhtVnRFltZ=w900-h675-p-k-no",
+   "bytes": 129257,
+   "w": 900,
+   "h": 675,
+   "sha256": "e55bcc20c7b2db13"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdlHE5bCEhEkzkhHXi3N7-JlpA9YaNDBi1ITXsFZGt43YpVmd-yQI2b-ca_Qb5cyaY_Y_e6VJ1GvEDUpXSaC4iYC-h_jEFVaFrReZRPBEjnQbclZI91xB2d7nZ5oKR10GTt4bsMCEuTEp1u=w900-h675-p-k-no",
+   "bytes": 140254,
+   "w": 900,
+   "h": 675,
+   "sha256": "5b12d949aaf02c78"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdb4iI0JIY9wW80LwuQ_DCodSEa1ihipX56s8l4NKo5VnylBS7ScM6h_EFmDX56cNoE-5TGtr4NZ2U4PrI0skYIiRA8PrKGBZv9ab4T-oxQK0LtTLDoBOmEqZfUEdM6922T4I3ipZENAjQ=w900-h675-p-k-no",
+   "bytes": 113177,
+   "w": 900,
+   "h": 675,
+   "sha256": "9eeee3902e43e7a8"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeamXwnlRhyHxj30MQSk9JLRyUKSK4PU5awjGnaxUeEaxckwvo3UTP292sxMyQ1z1kBegFy7NeWwUSmKCDSRWcznNB_TG39vL6ZiEo1zBDgu1qhbg7qg5pOn0BBB51JD5JWMRgQR_9mEprb=w900-h675-p-k-no",
+   "bytes": 108960,
+   "w": 900,
+   "h": 675,
+   "sha256": "923134530dd03a0a"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLevAwh5OOezwASr3EFhcyMDhYMnEgV_9YdP0MTTLpmmkkjj6o8fj8iCrCioJI7TyXx81x4hC6rotlnhgh5FtzPGnwS4U0Lni5N42U5XF1vWI_LoAHM6dOLcXLoLCJu0uQpKf7vg8-CEexQ=w900-h675-p-k-no",
+   "bytes": 106172,
+   "w": 900,
+   "h": 675,
+   "sha256": "5006c0d47f140fb3"
+  }
+ ],
+ "photos_available_on_listing": 10,
+ "compressed_150k": true
+}

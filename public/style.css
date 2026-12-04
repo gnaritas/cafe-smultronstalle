@@ -1,0 +1,77 @@
+:root {
+  --ink: #21362b; --ink2: #2e4a3b; --cream: #faf5ea; --cream2: #f1e8d5;
+  --butter: #e3b94e; --berry: #b04a3f; --moss: #7d9b76; --paper: #fffdf7;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: var(--ink); background: var(--cream); line-height: 1.55; }
+h1, h2, h3, .fbrand { font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, "Times New Roman", serif; }
+a { color: var(--berry); }
+a:hover { color: var(--ink); }
+.skip { position: absolute; left: -9999px; }
+.site { display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
+  padding: 14px 22px; background: var(--ink); color: var(--cream);
+  position: sticky; top: 0; z-index: 50; }
+.brand { color: var(--cream); text-decoration: none; font-family: "Iowan Old Style", Palatino, Georgia, serif;
+  font-size: 1.25rem; letter-spacing: .02em; }
+.brand span { display: block; font-size: .68rem; letter-spacing: .28em; text-transform: uppercase; color: var(--butter); }
+.navtoggle { display: none; }
+.navbtn { display: none; }
+.links { margin-left: auto; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.links a { color: var(--cream); text-decoration: none; font-size: .95rem; }
+.links a:hover { color: var(--butter); }
+.btn { display: inline-block; background: var(--berry); color: #fff !important; text-decoration: none;
+  padding: 10px 18px; border-radius: 999px; border: 0; font-size: .95rem; cursor: pointer; }
+.btn:hover { background: #8f3a31; }
+.btn-ghost { background: transparent; color: var(--ink) !important; border: 1.5px solid var(--ink); }
+.btn-ghost:hover { background: var(--ink); color: var(--cream) !important; }
+.btn-sm { padding: 7px 14px; font-size: .85rem; }
+main { display: block; }
+h1 { font-size: clamp(1.9rem, 4.5vw, 2.8rem); margin: 34px 22px 10px; max-width: 1060px; }
+h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); margin: 0 0 14px; }
+.hero { padding: 60px 22px 46px; max-width: 1060px; margin: 0 auto; }
+.hero.slim { padding: 70px 22px; text-align: center; }
+.hero h1 { margin: 6px 0 14px; }
+.kicker { letter-spacing: .22em; text-transform: uppercase; font-size: .74rem; color: var(--moss); margin: 0; }
+.sub { font-size: 1.12rem; max-width: 46em; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px; }
+.band { padding: 40px 22px; max-width: 1060px; margin: 0 auto; }
+.band.alt { background: var(--cream2); border-radius: 18px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.card { background: var(--paper); border: 1px solid #e4dcc8; border-radius: 14px; padding: 18px 20px; }
+.card h3 { margin: 0 0 8px; font-size: 1.12rem; }
+.card p { margin: 6px 0; }
+.prose { max-width: 1060px; margin: 0 auto; padding: 8px 22px 30px; }
+.prose p { max-width: 62em; }
+.src { color: #6d7a70; font-size: .85rem; }
+.addr { font-family: "Iowan Old Style", Palatino, Georgia, serif; font-size: 1.2rem; }
+.addr.big { font-size: 1.45rem; }
+.crumbs { max-width: 1060px; margin: 0 auto; padding: 0 22px 6px; font-size: .85rem; color: #6d7a70; }
+.crumbs a { color: #6d7a70; }
+.cform { display: grid; gap: 12px; max-width: 30em; margin: 18px 0; }
+.cform label { display: grid; gap: 4px; font-size: .9rem; }
+.cform input, .cform textarea { font: inherit; padding: 9px 12px; border-radius: 8px;
+  border: 1.5px solid #cfc6ae; background: var(--paper); color: var(--ink); }
+.cform .btn { justify-self: start; }
+.alt-contact { font-size: .95rem; color: #4c5a50; }
+.footline { margin-top: 46px; background: var(--ink); color: var(--cream); padding: 34px 22px 40px; }
+.fin { max-width: 1060px; margin: 0 auto; }
+.fbrand { font-size: 1.2rem; margin: 0 0 6px; color: var(--butter); }
+.footline p { margin: 4px 0; }
+.flinks a { color: var(--cream); }
+.fnote { color: #b9c4b6; font-size: .85rem; }
+@media (max-width: 760px) {
+  .grid3 { grid-template-columns: 1fr; }
+  .site { padding: 12px 16px; }
+  .navbtn { display: block; margin-left: auto; width: 34px; height: 26px; position: relative; cursor: pointer; }
+  .navbtn i, .navbtn i::before, .navbtn i::after { content: ""; position: absolute; left: 0; width: 100%; height: 2px;
+    background: var(--cream); border-radius: 2px; }
+  .navbtn i { top: 12px; }
+  .navbtn i::before { top: -8px; }
+  .navbtn i::after { top: 8px; }
+  .links { display: none; width: 100%; flex-direction: column; align-items: flex-start; gap: 12px; padding: 10px 0 4px; }
+  .navtoggle:checked ~ .links { display: flex; }
+  h1 { margin: 26px 16px 8px; }
+  .band, .prose, .hero { padding-left: 16px; padding-right: 16px; }
+}

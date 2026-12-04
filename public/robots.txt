@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cafe-smultronstalle-demo.up.railway.app/sitemap.xml

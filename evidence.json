@@ -1,0 +1,87 @@
+{
+ "slug": "cafe-smultronstalle",
+ "card": "t_ab56d354",
+ "built": "2026-12-04",
+ "claims": [
+  {
+   "claim": "Cafe Smultronstalle at 6 Wapping Road, Broad Brook (East Windsor), CT",
+   "sources": [
+    "patch.com/connecticut/windsorlocks/swedish-caf-opens-east-windsor-s-broad-brook",
+    "ctinsider.com/food/article/east-windsor-swedish-cafe-scandi-treats-22564658.php",
+    "cafe page JSON (cafesmultronstalle.com builder payload: '6 wapping Road, Broad Brook, CT')"
+   ]
+  },
+  {
+   "claim": "Swedish-inspired baking cafe: cardamom buns, house-made pastries, coffee/tea",
+   "sources": [
+    "card t_ab56d354 verified facts",
+    "patch.com 12-04 ('Swedish cardamom buns and coffee')"
+   ]
+  },
+  {
+   "claim": "Owner Olivia Smith; husband Drake Smith",
+   "sources": [
+    "patch.com swedish-caf-opens ('Olivia Smith, who runs the nearby Scandi Shoppe')",
+    "patch.com longtime-gift-shop-moves-ellington-broad-brook (Olivia + Drake Smith)"
+   ]
+  },
+  {
+   "claim": "Scandi Shoppe = longtime Scandinavian gift shop relocated from Ellington to Broad Brook; scandi-shoppe.com live",
+   "sources": [
+    "patch.com longtime-gift-shop-moves-ellington-broad-brook",
+    "scandi-shoppe.com curl sweep 12-04"
+   ]
+  },
+  {
+   "claim": "Smultronst\u00e4lle = Swedish for 'hidden gem'; name chosen from a random Instagram-feed post",
+   "sources": [
+    "ctinsider.com/food/article/east-windsor-swedish-cafe-scandi-treats-22564658.php"
+   ]
+  },
+  {
+   "claim": "Owner words: 'Smultronstalle grew from my love of sharing our Scandinavian heritage at the Scandi Shoppe' / 'we bring people together over thoughtfully made Swedish-inspired baking'",
+   "sources": [
+    "cafesmultronstalle.com builder JSON payload (card no-site evidence section)"
+   ]
+  },
+  {
+   "claim": "Storefront previously housed From Chan Bakeshop and Frankie B's Bakery",
+   "sources": [
+    "theconnecticutscoop.com east-windsor-scoop post",
+    "hoodline.com 2026/10 pipeline story"
+   ]
+  },
+  {
+   "claim": "Opened December 2026 (coverage 12-04 = OPEN NOW)",
+   "sources": [
+    "patch.com + ctinsider.com 12-04 coverage; CT Scoop 'opening soon' pre-Dec"
+   ]
+  },
+  {
+   "claim": "Instagram @smultronstallecafe",
+   "sources": [
+    "cafesmultronstalle.com builder JSON (IG link)"
+   ]
+  },
+  {
+   "claim": "Online ordering via Clover at cafesmultronstalle.cloveronline.com",
+   "sources": [
+    "cafesmultronstalle.com builder JSON (link); curl 200 verified 12-04"
+   ]
+  },
+  {
+   "claim": "Published contact email Scandinaviangiftshopct@gmail.com",
+   "sources": [
+    "scandi-shoppe.com home/our-story/get-in-touch/contact curl sweep 12-04 (card owner-email section)"
+   ]
+  }
+ ],
+ "omitted_unverified": [
+  "hours",
+  "phone",
+  "menu prices",
+  "zip code",
+  "geo coordinates"
+ ],
+ "notes": "Cardamom-bun cultural framing kept generic (spice description); no invented menu items. 'Two bakeries that never quite arrived' paraphrases Hoodline/CTScoop churn coverage (From Chan Bakeshop, Frankie B's Bakery)."
+}
